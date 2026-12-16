@@ -129,10 +129,12 @@ document.addEventListener("keyup", (e) => {
 
 function game() {
 
-    if (keys["KeyD"]) x += 5;
-	if (keys["KeyA"]) x -= 5;
-	if (keys["KeyW"]) y -= 5;
-	if (keys["KeyS"]) y += 5;
+const speed = getSpeed();
+
+if (keys["KeyD"]) x += speed;
+if (keys["KeyA"]) x -= speed;
+if (keys["KeyW"]) y -= speed;
+if (keys["KeyS"]) y += speed;
 	
 if (keys["KeyD"]) {
     rabbit.style.transform = "scaleX(1)";
@@ -364,5 +366,52 @@ function updateAuraShop() {
         }
     });
 }
+
+let permanentSpeed = 1;
+let boughtSpeeds = [];
+
+const speedOptions = {
+    1: { price: 20, multiplier: 1.5 },
+    2: { price: 40, multiplier: 2 },
+    3: { price: 70, multiplier: 3 },
+    4: { price: 120, multiplier: 4 }
+};
+
+function buySpeed(number) {
+    const option = speedOptions[number];
+
+    if (!option) return;
+
+    if (boughtSpeeds.includes(number)) {
+        permanentSpeed = option.multiplier;
+        return;
+    }
+
+    if (score < option.price) {
+        alert("Du brauchst " + speedOptions[number] + " Punkte!");
+        return;
+    }
+
+    score -= option.price;
+    scoreText.textContent = "Punkte: " + score;
+
+    boughtSpeeds.push(number);
+    permanentSpeed = option.multiplier;
+}
+
+function getSpeed() {
+    return 5 * permanentSpeed;
+}
+
+const speedBtn = document.getElementById("speedBtn");
+const speedMenu = document.getElementById("speedMenu");
+
+speedBtn.addEventListener("click", function() {
+    if (speedMenu.style.display === "block") {
+        speedMenu.style.display = "none";
+    } else {
+        speedMenu.style.display = "block";
+    }
+});
 
 game();
