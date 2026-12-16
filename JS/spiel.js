@@ -388,7 +388,7 @@ function buySpeed(number) {
     }
 
     if (score < option.price) {
-        alert("Du brauchst " + option.price + " Punkte!");
+        alert("Нужно " + option.price + " очков!");
         return;
     }
 
