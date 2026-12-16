@@ -302,10 +302,10 @@ let boughtAuras = [];
 
 const auraPrices = {
     1: 30,
-    2: 40,
-    3: 50,
-    4: 60,
-    5: 100
+    2: 50,
+    3: 70,
+    4: 80,
+    5: 150
 };
 
 const auraMultipliers = {
