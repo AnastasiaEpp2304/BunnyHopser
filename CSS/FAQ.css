@@ -1,0 +1,97 @@
+@charset "utf-8";
+
+body {overflow-y: auto;
+		overflow-x: hidden;
+			height: 1100px;}
+
+#Seitencontainer { width: 1920px;
+                height:200px;
+                background-color: #d0efff; 
+				position: relative;
+				left: -10px;
+				bottom: 50px;}
+
+.fluffyhop				{width: 400px;
+						height:400px; 
+						position: relative;
+						bottom: 75px;
+						left: 160px;}
+						
+.logo  					{ width: 8%;
+						height: 80%; 
+						position: relative;
+						bottom: 201px;
+						left: -400px;}
+
+.ddd { 					width: 5%;
+						height: 50%; 
+						position: relative;
+						bottom: 230px;
+						left: 1200px;}
+
+.hopser { position: relative;
+		bottom: 320px;
+		left: 570px; 
+		color: #49678D;
+		font-family: "Fredoka", sans-serif; }
+h1 { color: #db7093;
+	font-family: "Fredoka", sans-serif; 
+	position: relative;
+	left: 50px;}	
+
+.Startseite { position: relative;
+	bottom: 1px;
+	left: 50px;}
+	
+header 			{ width: 1700px;
+                height: 100px;
+                background-color: #ffddf4;
+				position: relative;
+				left: 50px;
+				bottom: -50px;
+				border-radius: 15px;
+				border: 4px dashed #f19cbb;}
+				
+nav	{ width: 1700px;
+                height: 100px;
+                background-color: #ffddf4;
+				position: relative;
+				left: 50px;
+				bottom: -60px;
+				border-radius: 15px;
+				border: 4px dashed #f19cbb;}
+				
+main 			{ width: 1700px;
+                height: 100px;
+                background-color: #ffddf4;
+				position: relative;
+				left: 50px;
+				bottom: -70px;
+				border-radius: 15px;
+				border: 4px dashed #f19cbb;}
+				
+footer	{ width: 1700px;
+                height: 100px;
+                background-color: #ffddf4;
+				position: relative;
+				left: 50px;
+				bottom: -80px;
+				border-radius: 15px;
+				border: 4px dashed #f19cbb;}
+				
+aside	{ width: 1700px;
+                height: 100px;
+                background-color: #ffddf4;
+				position: relative;
+				left: 50px;
+				bottom: -90px;
+				border-radius: 15px;
+				border: 4px dashed #f19cbb;}
+				
+.faq { text-align: center; }
+
+.za { 	color: #99badd;
+		font-size: 70px;
+		bottom: -30px;
+		left: 890px}
+				

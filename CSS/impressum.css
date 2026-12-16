@@ -1,0 +1,51 @@
+@charset "utf-8";
+
+body {overflow-y: auto;
+		overflow-x: hidden;
+			height: 1100px;}
+
+#Seitencontainer { width: 1920px;
+                height:200px;
+                background-color: #d0efff; 
+				position: relative;
+				left: -10px;
+				bottom: 50px;}
+
+.fluffyhop				{width: 400px;
+						height:400px; 
+						position: relative;
+						bottom: 75px;
+						left: 160px;}
+						
+.logo  					{ width: 8%;
+						height: 80%; 
+						position: relative;
+						bottom: 201px;
+						left: -400px;}
+
+.ddd { 					width: 5%;
+						height: 50%; 
+						position: relative;
+						bottom: 230px;
+						left: 1200px;}
+
+.hopser { position: relative;
+		bottom: 320px;
+		left: 570px; 
+		color: #49678D;
+		font-family: "Fredoka", sans-serif; }
+		
+h1 { color: #db7093;
+	font-family: "Fredoka", sans-serif; 
+	position: relative;
+	bottom: 400px;
+	left: 50px;}	
+
+.Startseite { position: relative;
+	bottom: 1px;
+	left: 50px;}
+	
+.impr2 { color: #a8516e;
+	position: relative;
+	bottom: -100px;
+	left: 30px;}

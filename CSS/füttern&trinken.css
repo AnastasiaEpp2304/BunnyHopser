@@ -1,0 +1,249 @@
+
+
+@charset "utf-8";
+
+body {overflow-y: auto;
+		overflow-x: hidden;
+			height: 1100px;}
+
+#Seitencontainer { width: 1920px;
+                height:200px;
+                background-color: #d0efff; 
+				position: relative;
+				left: -10px;
+				bottom: 50px;}
+
+.fluffyhop				{width: 400px;
+						height:400px; 
+						position: relative;
+						bottom: 75px;
+						left: 160px;}
+						
+.logo  					{ width: 8%;
+						height: 80%; 
+						position: relative;
+						bottom: 201px;
+						left: -400px;}
+
+.ddd { 					width: 5%;
+						height: 50%; 
+						position: relative;
+						bottom: 230px;
+						left: 1200px;}
+.ddd {
+    cursor: pointer;
+    z-index: 1001;
+}
+
+.menu {
+    display: none;
+}
+
+.menu.active {
+    display: block;
+    position: absolute;
+    top: 150px;
+    right: 40px;
+    z-index: 99999;
+    background: white;
+    padding: 20px;
+	border-radius: 20px;
+	box-shadow: 0 4px 15px rgba(50, 130, 190, 0.5);
+}
+
+.menu a {
+    display: block;
+    padding: 10px;
+    color: #49678D;
+	font-family: "Fredoka", sans-serif;
+}
+
+.hopser { position: relative;
+		bottom: 320px;
+		left: 570px; 
+		color: #49678D;
+		font-family: "Fredoka", sans-serif; }
+
+h1 { color: #db7093;
+	font-family: "Fredoka", sans-serif; 
+	position: relative;
+	bottom: 400px;
+	left: 50px;}	
+
+.Startseite { position: relative;
+	bottom: 1px;
+	left: 50px;}	
+	
+header 			{width: 1800px;
+                height: 980px;
+                background-color: #ffddf4;
+				position: relative;
+				left: 40px;
+				bottom: -40px;
+				border-radius: 15px;
+				border: 4px dashed #f19cbb;}
+		
+.e1 { width: 20%;
+	position: relative;
+	bottom: -20px;
+	left: 100px;
+	border-radius: 10px;
+	transition: transform 0.3s ease;}
+.e1:hover { transform: scale(1.03);}
+	
+.e2 { width: 20%;
+	position: relative;
+	bottom: -20px;
+	left: 140px;
+	border-radius: 10px;
+	transition: transform 0.3s ease;}		
+.e2:hover { transform: scale(1.03);}	
+	
+.t1 { width: 20%;
+	position: relative;
+	bottom: -20px;
+	left: 180px;
+	border-radius: 10px;
+	transition: transform 0.3s ease;}		
+.t1:hover { transform: scale(1.03);}	
+	
+.e3 { width: 20%;
+	position: relative;
+	bottom: -20px;
+	left: 220px;
+	border-radius: 10px;
+	transition: transform 0.3s ease;}		
+.e3:hover { transform: scale(1.03);}
+					
+.t2 { width: 20%;
+	position: relative;
+	bottom: -110px;
+	left: 100px;
+	border-radius: 10px;
+	transition: transform 0.3s ease;}
+.t2:hover { transform: scale(1.03);}
+
+.e4 { width: 20%;
+	position: relative;
+	bottom: -110px;
+	left: 140px;
+	border-radius: 10px;
+	transition: transform 0.3s ease;}		
+.e4:hover { transform: scale(1.03);}
+		
+.e5 { width: 20%;
+	position: relative;
+	bottom: -110px;
+	left: 180px;
+	border-radius: 10px;
+	transition: transform 0.3s ease;}		
+.e5:hover { transform: scale(1.03);}	
+	
+.e6 { width: 20%;
+	position: relative;
+	bottom: -110px;
+	left: 220px;
+	border-radius: 10px;
+	transition: transform 0.3s ease;}		
+.e6:hover { transform: scale(1.03);}
+
+.kt { position: relative;
+	bottom: 580px;
+	left: 170px; }
+.kt1 { color: #4682b4;
+	position: relative;
+	bottom: 1210px;
+	left: 265px; }
+
+.ss { position: relative;
+	bottom: 640px;
+	left: 580px; }
+.ss1 { color: #4682b4;
+	position: relative;
+	bottom: 1270px;
+	left: 675px; }
+
+.bd { position: relative;
+	bottom: 700px;
+	left: 960px; }
+.bd1 { color: #4682b4;
+	position: relative;
+	bottom: 1330px;
+	left: 1085px; }
+
+.nn { position: relative;
+	bottom: 760px;
+	left: 1450px; }
+.nn1 { color: #4682b4;
+	position: relative;
+	bottom: 1390px;
+	left: 1490px; }
+
+.rd { position: relative;
+	bottom: 370px;
+	left: 145px; }
+.rd1 { color: #4682b4;
+	position: relative;
+	bottom: 1000px;
+	left: 265px; }
+	
+.rb { position: relative;
+	bottom: 430px;
+	left: 595px; }
+.rb1 { color: #4682b4;
+	position: relative;
+	bottom: 1060px;
+	left: 675px; }
+
+.cl { position: relative;
+	bottom: 490px;
+	left: 950px; }
+.cl1 { color: #4682b4;
+	position: relative;
+	bottom: 1120px;
+	left: 1085px; }
+	
+.mn { position: relative;
+	bottom: 550px;
+	left: 1360px; }
+.mn1 { color: #4682b4;
+	position: relative;
+	bottom: 1180px;
+	left: 1495px; }
+
+footer 			{ width: 1700px;
+                height:150px;
+                background-color: #e9f7ff; 
+				position: relative;
+				left: 90px;
+				bottom: 440px;
+				border-radius: 15px;
+				border: 4px dashed #4285B4;}
+
+.tiktok { 				width: 5%;
+						height: 58%; 
+						position: relative;
+						bottom: 110px;
+						left: 255px;}
+
+.facebook { 			width: 5%;
+						height: 58%; 
+						position: relative;
+						bottom: 109px;
+						left: 255px;}
+
+.insta { 				width: 5%;
+						height:58%; 
+						position: relative;
+						bottom: 110px;
+						left: 255px;}
+
+.footer-text { color: #49678D;
+				position: relative;
+				bottom: -35px;
+				left: 30px; }
+
+.footer-text2 { color: #49678D;
+				position: relative;
+				bottom: 25px;
+				left: 1400px; }

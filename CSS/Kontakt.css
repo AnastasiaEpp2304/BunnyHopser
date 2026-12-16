@@ -1,0 +1,104 @@
+@charset "utf-8";
+
+body {overflow-y: auto;
+		overflow-x: hidden;
+			height: 1200px;}
+			
+#Seitencontainer { width: 1920px;
+                height:200px;
+                background-color: #d0efff; 
+				position: relative;
+				left: -10px;
+				bottom: 50px;}
+
+.fluffyhop				{width: 400px;
+						height:400px; 
+						position: relative;
+						bottom: 75px;
+						left: 160px;}
+						
+.logo  					{ width: 8%;
+						height: 80%; 
+						position: relative;
+						bottom: 201px;
+						left: -400px;}
+
+.ddd { 					width: 5%;
+						height: 50%; 
+						position: relative;
+						bottom: 230px;
+						left: 1200px;}
+
+.hopser { position: relative;
+		bottom: 320px;
+		left: 570px; 
+		color: #49678D;
+		font-family: "Fredoka", sans-serif; }
+		
+h1 { color: #db7093;
+	font-family: "Fredoka", sans-serif; 
+	position: relative;}	
+	
+.Startseite { position: relative;
+	bottom: -930px;
+	left: 1300px;}
+.impr { 
+position: relative;
+		bottom: -45px;
+		left: 255px;}
+.impr1 { color:#4682b4;
+		position: relative;
+		bottom: -50px;
+		left: 155px;}
+	
+header 			{width: 1800px;
+                height: 500px;
+                background-color: #ffddf4;
+				position: relative;
+				left: 40px;
+				bottom: -40px;
+				border-radius: 15px;
+				border: 4px dashed #f19cbb;}
+				
+header h1 { position: relative;
+		bottom: -100px;
+		left: 600px;}
+
+header h2 {  color: #4682b4;
+		font-family: "Fredoka", sans-serif; 
+		position: relative;
+		bottom: 60px;
+		left: 950px;}
+		
+main		{width: 1000px;
+                height: 400px;
+                background-color: #ffddf4;
+				position: relative;
+				left: 40px;
+				bottom: -50px;
+				border-radius: 15px;
+				border: 4px dashed #f19cbb;}
+.karte {		width: 40%;
+				position: relative;
+				left: 30px;
+				bottom: -55px;
+				border-radius: 15px;}
+				
+.karte1 {		color:#4682b4;
+				position: relative;
+				left: 500px;
+				bottom: 160px;}
+				
+.karte2 {		color:#4682b4;
+				position: relative;
+				left: 500px;
+				bottom: 180px;}	
+				
+footer 			{width: 700px;
+                height: 250px;
+                background-color: #ffddf4;
+				position: relative;
+				left: 1060px;
+				bottom: 358px;
+				border-radius: 15px;
+				border: 4px dashed #f19cbb;}
