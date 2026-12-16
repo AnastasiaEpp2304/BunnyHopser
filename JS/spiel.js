@@ -328,7 +328,7 @@ function buyAura(number) {
 
     // Если не хватает очков
     if (score < auraPrices[number]) {
-        alert("Du brauchst " + auraPrices[number] + " Punkte!");
+        alert("Нужно " + auraPrices[number] + " очков!");
         return;
     }
 
@@ -388,7 +388,7 @@ function buySpeed(number) {
     }
 
     if (score < option.price) {
-        alert("Du brauchst " + speedOptions[number] + " Punkte!");
+        alert("Du brauchst " + option.price + " Punkte!");
         return;
     }
 
@@ -398,7 +398,6 @@ function buySpeed(number) {
     boughtSpeeds.push(number);
     permanentSpeed = option.multiplier;
 }
-
 function getSpeed() {
     return 5 * permanentSpeed;
 }
