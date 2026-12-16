@@ -161,7 +161,8 @@ if (keys["KeyA"]) {
 
     rabbit.style.left = x + "px";
     rabbit.style.top = y + "px";
-
+	updateAuraPosition();
+	
     const rabbitRect = rabbit.getBoundingClientRect();
     const carrotRect = carrot.getBoundingClientRect();
     const apfelRect = apfel.getBoundingClientRect();
@@ -175,7 +176,7 @@ if (keys["KeyA"]) {
 
         growRabbit();
 
-        score++;
+        score += getAuraMultiplier();
         scoreText.textContent = "Punkte: " + score;
 
         carrot.style.left =
@@ -193,7 +194,7 @@ if (keys["KeyA"]) {
     ) {
 		growRabbit();
 		
-        score += 3;
+        score += 3* getAuraMultiplier();
         scoreText.textContent = "Punkte: " + score;
 
         apfel.style.display = "none";
@@ -219,7 +220,7 @@ if (
     rabbitRect.bottom - 30 > strawberryRect.top
 ) {
 
-    score += 10;
+    score += 10* getAuraMultiplier();
 
     scoreText.textContent = "Punkte: " + score;
 
@@ -233,11 +234,135 @@ if (
 
         strawberry.style.top =
             Math.random() * (window.innerHeight - strawberry.offsetHeight) + "px";
-    }, 30000);
+    }, 40000);
 }
 
     requestAnimationFrame(game);
 	
+}
+const aura = document.getElementById("aura");
+
+let activeAura = 0;
+
+const auras = {
+    1: { image: "img/aura1.png", multiplier: 1.5 },
+    2: { image: "img/aura2.png", multiplier: 2 },
+    3: { image: "img/aura3.png", multiplier: 2.5 },
+    4: { image: "img/aura4.png", multiplier: 3 },
+    5: { image: "img/aura5.png", multiplier: 4 }
+};
+
+function equipAura(number) {
+    if (!auras[number]) return;
+
+    activeAura = number;
+    aura.src = auras[number].image;
+    aura.style.display = "block";
+    updateAuraPosition();
+}
+
+function updateAuraPosition() {
+    if (activeAura === 0) return;
+
+    const rect = rabbit.getBoundingClientRect();
+
+    // Аура на 30% больше кролика
+    const size = rect.width * 1.3;
+
+    aura.style.width = size + "px";
+    aura.style.height = size + "px";
+
+    // Центрируем ауру
+    aura.style.left =
+        window.scrollX + rect.left + rect.width / 2 - size / 2 + "px";
+
+    aura.style.top =
+        window.scrollY + rect.top + rect.height / 2 - size / 2 + "px";
+}
+
+function getAuraMultiplier() {
+    return activeAura === 0 ? 1 : auras[activeAura].multiplier;
+}
+
+function removeAura() {
+    activeAura = 0;
+    aura.style.display = "none";
+}
+
+const auraBtn = document.getElementById("auraBtn");
+const auraMenu = document.getElementById("auraMenu");
+
+auraBtn.addEventListener("click", () => {
+    auraMenu.classList.toggle("open");
+});
+
+let boughtAuras = [];
+
+const auraPrices = {
+    1: 30,
+    2: 40,
+    3: 50,
+    4: 60,
+    5: 100
+};
+
+const auraMultipliers = {
+    1: 1.5,
+    2: 2,
+    3: 2.5,
+    4: 3,
+    5: 4
+};
+
+function buyAura(number) {
+
+    if (!auras[number]) return;
+
+    // Если аура уже куплена
+    if (boughtAuras.includes(number)) {
+        equipAura(number);
+        return;
+    }
+
+    // Если не хватает очков
+    if (score < auraPrices[number]) {
+        alert("Du brauchst " + auraPrices[number] + " Punkte!");
+        return;
+    }
+
+    // Покупаем ауру
+    score -= auraPrices[number];
+
+    boughtAuras.push(number);
+
+    scoreText.textContent = "Punkte: " + score;
+
+    // Надеваем ауру
+    equipAura(number);
+}
+
+function getAuraMultiplier() {
+    if (activeAura === 0) return 1;
+
+    return auraMultipliers[activeAura];
+}
+
+function updateAuraShop() {
+    const auraImages = document.querySelectorAll("#auraMenu img");
+
+    auraImages.forEach((img, index) => {
+        const number = index + 1;
+
+        img.classList.remove("bought", "equipped");
+
+        if (boughtAuras.includes(number)) {
+            img.classList.add("bought");
+        }
+
+        if (activeAura === number) {
+            img.classList.add("equipped");
+        }
+    });
 }
 
 game();

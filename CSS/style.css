@@ -46,18 +46,25 @@ font-family: "Fredoka", sans-serif; }
     position: absolute;
     top: 30px;
     right: 30px;
-    background: pink;
+    background-color: pink;
     color: white;
     border: 3px solid #f78fa7;
     border-radius: 20px;
     padding: 12px 25px;
     font-size: 20px;
     font-family: "Fredoka", sans-serif;
-	 outline: none;}
+	outline: none;}
+
+#shopBtn:hover {
+    background: #ffa6c9  ;
+	border: 3px solid #f56991;
+    transform: scale(1.05);
+    transition: 0.2s;
+}
 
 #skinMenu {
 position: absolute;
-top: 80px;
+top: 100px;
 right: 30px;
 background: white;
 border: 3px solid #495af;
@@ -71,4 +78,78 @@ width: 70px;
 height: auto;
 cursor: pointer;
 margin: 10px;
+transition: 0.2s;
+}
+
+#skinMenu img:hover {
+    transform: scale(1.15);
+}
+
+#auraBtn {
+    position: absolute;
+    top: 32px;
+    right: 150px;
+    padding: 12px 25px;
+    background: #e0b9ff;
+    border: 3px solid #b57edc;
+    border-radius: 20px;
+    color: white;
+    font-family: "Fredoka", sans-serif;
+    font-size: 18px;
+    cursor: pointer;
+    z-index: 101;
+	outline: none;
+}
+
+#auraBtn:hover {
+    background: #bf94e4 ;
+	border: 3px solid #734f96;
+    transform: scale(1.05);
+    transition: 0.2s;
+}
+
+#auraMenu {
+    display: none;
+    position: absolute;
+    top: 100px;
+    right: 70px;
+    padding: 15px;
+    border-radius: 20px;
+    z-index: 100;
+
+    display: none;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 250px;
+}
+
+#auraMenu img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+#auraMenu img:hover {
+    transform: scale(1.15);
+}
+
+#auraMenu.open {
+    display: flex;
+}
+
+#aura {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    z-index: 1;
+    pointer-events: none;
+    display: none;
+}
+
+.rabbit {
+    z-index: 2;
 }
