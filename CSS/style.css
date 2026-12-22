@@ -4,8 +4,8 @@ body {overflow-y: hidden;
 		overflow-x: hidden;
 			height: 1000px;}
 
-.rabbit { width: 70px;
-    height: 70px;
+.rabbit { width: 20%;
+    height: 20%;
     position: absolute;
     left: 700px;
     top: 300px;
